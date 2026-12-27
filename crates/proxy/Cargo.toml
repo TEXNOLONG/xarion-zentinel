@@ -149,7 +149,7 @@ xxhash-rust = { version = "0.8", features = ["xxh3"] }
 murmur3 = "0.5"
 
 # File watching for hot reload
-notify = "8.2"
+notify = "9.0"
 
 # Networking
 tokio-util = { version = "0.7", features = ["codec"] }
