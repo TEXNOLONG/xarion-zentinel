@@ -1,3 +1,9 @@
+# XARION / zentinel
+
+A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+
+---
+
 <p align="center">
   <a href="https://zentinelproxy.io">
     <picture>
