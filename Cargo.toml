@@ -101,7 +101,7 @@ arc-swap = "1.9"
 base64 = "0.23"
 
 # Memory allocator (better performance for allocation-heavy workloads)
-tikv-jemallocator = "0.7"
+tikv-jemallocator = "0.8"
 
 [profile.release]
 opt-level = 3
